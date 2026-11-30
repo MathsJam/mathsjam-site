@@ -174,6 +174,7 @@ This is a list of talks which were given at the 2026 MathsJam Gathering, includi
         <p>Martin presented the principle of Least Action, which states that particle trajectories are those that minimise a particular function. Martin presented approaches due to Lagrange and Maupertuis. Martin used Excel's solver function to do that minimisation and thence derived several particle trajectories. Newton's and Kepler's laws emerge from this simple principle.</p>
         <ul>
           <li><a href="{{site.url}}/assets/talks/2026/MartinWhitworth-LeastAction.pptx">Martin's slides (PPT)</a></li>
+          <li><a href="{{site.url}}/assets/talks/2026/MartinWhitworth-LeastActionSpreadsheet.xlsx">Martin's spreadsheet (XLS)</a></li>
         </ul>
       </article>
       <article>
