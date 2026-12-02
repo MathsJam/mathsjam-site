@@ -20,9 +20,11 @@ hiatus_months:
     - 2019-05
     - 2026-05
 jam_date_rule: fourth Thursday
+december_jam_date_rule: third Thursday
 changed_dates:
     - 2018-12-18
     - 2022-10-20
+    - 2026-12-17
 start_time: 7pm
 links:
     facebook:
