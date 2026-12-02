@@ -23,6 +23,7 @@ jam_date_rule: fourth Thursday
 changed_dates:
     - 2018-12-18
     - 2022-10-20
+    - 2026-12-17
 start_time: 7pm
 links:
     facebook:
