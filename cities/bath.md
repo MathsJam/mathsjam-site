@@ -14,7 +14,7 @@ location:
     url: https://www.salamanderbath.co.uk/
     lon: -2.36213
     lat: 51.3834592,
-hiatus: false
+hiatus: true
 hiatus_months:
     - 2020-03
 start_time: 7pm onwards
