@@ -36,6 +36,7 @@ hiatus_months:
     - 2026-03
     - 2026-06
     - 2026-07
+    - 2026-12
 start_time: 7:00pm - 9:00pm
 poster_text: |
     Es una oportunidad mensual para que aficionados a
