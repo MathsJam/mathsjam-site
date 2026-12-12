@@ -20,6 +20,7 @@ hiatus_months:
 changed_dates:
     - 2017-12-19
     - 2024-11-12
+    - 2026-12-22
 links:
     twitter:
         text: '@LeedsMathsJam'
