@@ -25,7 +25,9 @@ changed_dates:
     - 2025-09-24
     - 2025-12-17
     - 2026-03-25
+    - 2026-12-16
 jam_date_rule: second-last Wednesday
+december_jam_date_rule: third-last Wednesday
 links:
     twitter:
         text: '@CAMMathsJam'
